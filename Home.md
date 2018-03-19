@@ -5,12 +5,10 @@
 * Learn and review basics of Unix Shell, using software carpentry as a guide. 
 
 ## Commands
-_prompt used for Unix Shell_ <br/>
-_$_ <br/>
-_lists content of a directory_<br/>
-_$ ls_ <br/>
-_shows manual_<br/>
-$ man ls => <br/>
+
+$ = _prompt used for Unix Shell_ <br/>
+$ ls = _lists content of a directory_<br/>
+$ man ls = _shows manual_ <br/>
 $ pwd = print working directory<br/>
 
 
