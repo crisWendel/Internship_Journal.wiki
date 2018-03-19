@@ -8,7 +8,11 @@
 $ = _prompt used for Unix Shell_
 
 $ ls = _lists content of a directory_
+
 $ man ls = _shows manual_
+$ pwd = print working directory
+
+
 ### Day 18 ~ March 19, 2018
 
 ## Goals:
