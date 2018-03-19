@@ -5,7 +5,7 @@
 * Learn and review basics of Unix Shell, using software carpentry as a guide. 
 
 ## Commands
-$  # prompt used for Unix Shell
+$  #prompt used for Unix Shell
 
 $ ls = lists content of a directory
 $ man ls = 
