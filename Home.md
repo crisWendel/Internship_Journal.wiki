@@ -6,7 +6,6 @@
 
 ## Commands
 $  # prompt used for Unix Shell
-***
 
 $ ls = lists content of a directory
 $ man ls = 
