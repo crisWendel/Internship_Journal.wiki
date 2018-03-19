@@ -5,10 +5,10 @@
 * Learn and review basics of Unix Shell, using software carpentry as a guide. 
 
 ## Commands
-$  #prompt used for Unix Shell
+$ = _prompt used for Unix Shell_
 
-$ ls = lists content of a directory
-$ man ls = 
+$ ls = _lists content of a directory_
+$ man ls = _shows manual_
 ### Day 18 ~ March 19, 2018
 
 ## Goals:
