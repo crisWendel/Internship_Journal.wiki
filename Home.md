@@ -6,12 +6,12 @@
 
 ## Commands
 _prompt used for Unix Shell_ <br/>
-_$_
-_lists content of a directory_
-_$ ls_
+_$_ <br/>
+_lists content of a directory_<br/>
+_$ ls_ <br/>
 _shows manual_<br/>
-$ man ls => 
-$ pwd = print working directory
+$ man ls => <br/>
+$ pwd = print working directory<br/>
 
 
 ### Day 18 ~ March 19, 2018
