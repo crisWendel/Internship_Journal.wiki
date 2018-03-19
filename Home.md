@@ -7,10 +7,10 @@
 ## Commands
 _prompt used for Unix Shell_ <br/>
 _$_
-
-$ ls = _lists content of a directory_
-
-$ man ls = _shows manual_<br/>
+_lists content of a directory_
+_$ ls_
+_shows manual_<br/>
+$ man ls => 
 $ pwd = print working directory
 
 
@@ -20,4 +20,3 @@ $ pwd = print working directory
 * Set up SSH keys (not done)
 * continue with python coding_exercises
 * Update Internship_Journal
-
