@@ -6,6 +6,8 @@
 
 ## Commands
 $  # prompt used for Unix Shell
+***
+
 $ ls = lists content of a directory
 $ man ls = 
 ### Day 18 ~ March 19, 2018
