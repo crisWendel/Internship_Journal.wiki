@@ -9,7 +9,7 @@ $ = _prompt used for Unix Shell_
 
 $ ls = _lists content of a directory_
 
-$ man ls = _shows manual_\n
+$ man ls = _shows manual_<br/>
 $ pwd = print working directory
 
 
