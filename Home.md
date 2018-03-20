@@ -23,7 +23,10 @@ $ ls -R -t  = directories are sorted by time and last change <br/>
 $ ls -lh Documents  = argument <-> parameter, input turns to a command <br/>
 $ ls -F Desktop  = shows/ lists Desktop content <br/>
 
+# Day 2 ~ 02/20/2018
 
+### Goals
+* Learn Unix Shell from Software Carpentry
 # Day 18 ~ March 19, 2018
 
 ## Goals:
