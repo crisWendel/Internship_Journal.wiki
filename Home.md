@@ -14,7 +14,14 @@ $ Ctrl-l = cleans the screen <br/>
 $ PS1 ='$ ' **=** to start the commands with $ only <br/>
 $ / = root directory <br/>
   bin = built-in programs <br/>
-$ ls -F = add trailing "/" to the names of directories = "Flag" is an option. <br/>
+$ ls -F = add trailing "/" to the names of directories = "Flag" is an option <br/>
+$ man ls = to see many other flags <br/>
+$ ls -l  = shows file/directory names, size and time of last modification <br/>
+$ ls -l-h   = makes file size more readable to 2 digits <br/>
+$ ls -R   = lists directories and sub-directories <br/>
+$ ls -R -t  = directories are sorted by time and last change <br/>
+$ ls -lh Documents  = argument <-> parameter, input turns to a command <br/>
+$ ls -F Desktop  = shows/ lists Desktop content <br/>
 
 
 # Day 18 ~ March 19, 2018
